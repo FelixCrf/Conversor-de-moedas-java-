@@ -7,11 +7,11 @@ public class Conversor {
     public double valorInserido;
 
     public double opcao1(){
-     return valorInserido / taxaDolar;
+        return valorInserido * taxaDolar;
     }
 
     public double opcao2(){
-        return valorInserido * taxaDolar;
+        return valorInserido / taxaDolar;
     }
 
     public double opcao3(){
